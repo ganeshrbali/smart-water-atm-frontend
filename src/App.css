@@ -1,0 +1,89 @@
+.page {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  color: #222;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 40px;
+  background: white;
+}
+
+.hero-left {
+  flex: 1;
+}
+
+.brand {
+  color: gray;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.subtitle {
+  margin: 15px 0;
+  line-height: 1.6;
+}
+
+button {
+  background: black;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.qr-box {
+  background: white;
+  padding: 20px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.product-section,
+.steps-section,
+.benefits-section,
+.form-section,
+.footer {
+  padding: 40px;
+  background: white;
+  margin: 20px;
+  border-radius: 20px;
+}
+
+.product-image {
+  width: 100%;
+  max-width: 700px;
+  display: block;
+  margin: auto;
+  border-radius: 16px;
+}
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.steps-grid div {
+  padding: 20px;
+  background: #f0f0f0;
+  border-radius: 12px;
+  text-align: center;
+}
+
+form {
+  display: grid;
+  gap: 15px;
+}
+
+input,
+textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
